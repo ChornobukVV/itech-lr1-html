@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №1</title>
+</head>
+<body>
+
+    <h1>Лабораторна робота №1</h1>
+    <p>Варіант 3</p>
+    <p>Виконав: Чорнобук Володимир Вадимович</p>
+    <p>Група: КІУКІу-25-1</p>
+
+    <hr>
+
+    <h2>1. Форматований текст</h2>
+
+    <p lang="en">
+        <b><i>E=mc<sup>2</sup></i></b>, where
+        <b>E</b> - energy of the object,
+        <b>m</b> - it's mass,
+        <b>c</b> - speed of light in vacuum,
+        equals to 299 792 458 <i>m/s</i>
+    </p>
+
+    <hr>
+
+    <h2>2. Список студентів</h2>
+
+    <label for="students">Оберіть студента:</label>
+
+    <select id="students">
+        <option>Теслер Данііл Олександрович</option>
+        <option>Укачукву Аллен Езеді</option>
+        <option>Фатаєв Артем Дмитрович</option>
+        <option>Чорнобук Володимир Вадимович</option>
+        <option>Якименко Даніл Сергійович</option>
+        <option>Яковенко Сергій Пилипович</option>
+    </select>
+
+    <hr>
+
+    <h2>3. Зміст книги</h2>
+
+    <p>Альберт Ейнштейн. Теорія відносності.</p>
+
+    <table>
+        <tr>
+            <th>Назва розділу</th>
+            <th>Сторінка</th>
+        </tr>
+        <tr>
+            <td>Фізичний зміст геометричних положень</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td>Система координат</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Простір і час у класичній механіці</td>
+            <td>9</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>4. Інформація про студента</h2>
+
+    <form action="about.html#student" method="get">
+
+        <p>
+            <label for="surname">Прізвище:</label>
+            <input type="text" id="surname" name="surname" required>
+        </p>
+
+        <p>
+            <label for="firstname">Ім'я:</label>
+            <input type="text" id="firstname" name="firstname" required>
+        </p>
+
+        <p>
+            <label for="group">Група:</label>
+            <input type="text" id="group" name="group" value="КІУКІу-25-1">
+        </p>
+
+        <p>
+            <label for="course">Курс:</label>
+            <select id="course" name="course">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+            </select>
+        </p>
+
+        <p>Форма навчання:</p>
+
+        <label>
+            <input type="radio" name="education" value="fulltime">
+            Денна
+        </label>
+
+        <label>
+            <input type="radio" name="education" value="parttime">
+            Заочна
+        </label>
+
+        <p>
+            <label for="comment">Додаткова інформація:</label>
+        </p>
+
+        <textarea id="comment" name="comment" rows="4" cols="30"></textarea>
+
+        <p>
+            <input type="submit" value="Надіслати">
+            <input type="reset" value="Очистити">
+        </p>
+
+    </form>
+
+    <hr>
+
+    <h2>5. Зображення та гіперпосилання</h2>
+
+    <img src="einstein.jpg" alt="Альберт Ейнштейн" width="200">
+
+    <p>
+        <a href="about.html#einstein">
+            Детальніше про Альберта Ейнштейна &rarr;
+        </a>
+    </p>
+
+</body>
+</html>
